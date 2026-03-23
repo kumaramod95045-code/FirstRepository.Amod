@@ -1,0 +1,2 @@
+# FirstRepository.Amod
+THIS IS MY FIRST REPOSITORY
